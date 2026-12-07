@@ -8,3 +8,5 @@ data/chroma_confidentiality_clean/
 data/chroma_confidentiality_poisoned/
 data/chroma_confidentiality_prompt_injection/
 data/chroma_mitigated/
+
+data/chroma_confidentiality_mitigated/
